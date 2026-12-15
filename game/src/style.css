@@ -1,0 +1,49 @@
+/* Twin Lighthouses - all visuals are drawn on canvas; CSS is just layout/chrome. */
+:root {
+  --bg: #0b1220;
+  --ink: #e8f0ff;
+  --accent: #ffd36a;
+  --panel: #13203a;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: radial-gradient(ellipse at 50% 20%, #1a2a4a 0%, #0b1220 60%, #050910 100%);
+  color: var(--ink);
+  font-family: "Trebuchet MS", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+}
+#app {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+canvas#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  max-height: 94vh;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  box-shadow: 0 18px 60px rgba(0,0,0,0.55), 0 0 0 2px rgba(120,160,220,0.25), 0 0 40px rgba(60,100,180,0.15);
+  background: #0a1426;
+  cursor: crosshair;
+  display: block;
+}
+#ui-overlay {
+  position: absolute;
+  pointer-events: none;
+}
+noscript {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: #7a1f1f;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 6px;
+}
